@@ -84,7 +84,7 @@ function LoginPageInner() {
   };
 
   return (
-    <div className="flex min-h-screen items-center justify-center bg-background px-4">
+    <div className="relative flex min-h-screen items-center justify-center bg-background px-4">
       <Card className="w-full max-w-md border-border bg-card">
         <CardHeader className="items-center text-center">
           <div className="mb-2 flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10">
@@ -177,6 +177,20 @@ function LoginPageInner() {
           </p>
         </CardContent>
       </Card>
+      <footer
+        aria-label="Legal information"
+        className="absolute inset-x-0 bottom-4 flex flex-wrap justify-center gap-x-5 gap-y-2 px-4 text-xs text-muted-foreground"
+      >
+        <Link href="/privacy" className="hover:text-foreground">
+          Privacy
+        </Link>
+        <Link href="/terms" className="hover:text-foreground">
+          Terms
+        </Link>
+        <Link href="/data-deletion" className="hover:text-foreground">
+          Data deletion
+        </Link>
+      </footer>
     </div>
   );
 }
